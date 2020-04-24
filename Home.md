@@ -2,8 +2,8 @@ Welcome to the netty-websocket-proxy wiki!
 
 ### Configuration file explanation
 **config-example-server.json**
-{
 
+{
   "server": "0.0.0.0",//Refers to the server itself
 
   "port_password": {
