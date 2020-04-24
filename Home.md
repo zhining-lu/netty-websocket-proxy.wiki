@@ -1,7 +1,8 @@
 Welcome to the netty-websocket-proxy wiki!
 
 ### Configuration file explanation
-**config-example-server.json**
+
+  **config-example-server.json**
 
 {
 
@@ -15,11 +16,11 @@ Welcome to the netty-websocket-proxy wiki!
 
 }
 
-**config-example-client.json**
+  **config-example-client.json**
 
 {
 
-  "server": "127.0.0.1",//server ip
+  "server": "127.0.0.1",//server address
 
   "port_password": {
 
