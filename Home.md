@@ -18,6 +18,7 @@ Welcome to the netty-websocket-proxy wiki!
 }`
 
   **config-example-client.json**
+
 `{ 
 
     "server": "127.0.0.1",//server address   
@@ -34,8 +35,7 @@ Welcome to the netty-websocket-proxy wiki!
 
 }`
 ### Data flow
-![](https://img-blog.csdnimg.cn/20200504230005525.png)
-[https://img-blog.csdnimg.cn/20200504230005525.png](https://img-blog.csdnimg.cn/20200504230005525.png)
+![https://img-blog.csdnimg.cn/20200504230005525.png](https://img-blog.csdnimg.cn/20200504230005525.png)
 
 
 
