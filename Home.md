@@ -1,6 +1,4 @@
 Welcome to the netty-websocket-proxy wiki!
-### Data flow
-![](https://img-blog.csdnimg.cn/20200504225232508.png)
 
 ### Configuration file explanation
 
