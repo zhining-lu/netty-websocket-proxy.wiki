@@ -35,7 +35,7 @@ Welcome to the netty-websocket-proxy wiki!
 
 }`
 ### Data flow
-![https://img-blog.csdnimg.cn/20200504230005525.png](https://img-blog.csdnimg.cn/20200504230005525.png)
+![https://img-blog.csdnimg.cn/20200505124058289.png](https://img-blog.csdnimg.cn/20200505124058289.png)
 
 
 
